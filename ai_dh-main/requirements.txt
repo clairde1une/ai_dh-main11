@@ -1,0 +1,9 @@
+flask
+edge-tts
+pygame
+pyaudio
+keyboard
+numpy==1.26.4
+funasr_onnx==0.4.1
+openai
+librosa
